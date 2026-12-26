@@ -1,0 +1,12 @@
+# Local recording and test artifacts
+/work/
+/*.zip
+/*.mp4
+!/*-双武器派生演示.mp4
+/*-界面预览.png
+/*-双持钩枪预览.png
+
+# Local configuration
+.env
+.env.*
+node_modules/
